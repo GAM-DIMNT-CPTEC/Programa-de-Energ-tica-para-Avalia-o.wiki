@@ -1,6 +1,3 @@
-Programa-de-Energ-tica-para-Avaliação
-Programa de Energética para Avaliação
-
 Software de energética disponibilizado pelo Sérgio Henrique.
 
 Manual de instruções e dados de entrada estão disponíveis.
